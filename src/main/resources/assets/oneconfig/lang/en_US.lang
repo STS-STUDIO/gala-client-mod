@@ -1,0 +1,17 @@
+oneconfig.notification.first_launch.title=Welcome to Gala Client!
+oneconfig.notification.first_launch.message=Press '%s' to open GalaConfig and access all your mod settings in one place.
+oneconfig.preferences.show_first_launch_message.title=Show First Launch Message
+oneconfig.preferences.show_first_launch_message.description=Show the welcome message the first time Gala Client is launched.
+oneconfig.preferences.keybind.title=GalaConfig Keybind
+oneconfig.preferences.keybind.description=The keybind used to open the GalaConfig menu.
+oneconfig.pagegroup.oneconfig=GalaConfig
+oneconfig.pagegroup.polyfrost=Gala
+oneconfig.preferences.background_blur.description=Blurs the full game background when the GalaConfig menu is open.
+oneconfig.preferences.page_opacity.description=How opaque the GalaConfig content panel background is.
+oneconfig.preferences.sidebar_opacity.description=How opaque the GalaConfig sidebar background is.
+oneconfig.preferences.glow_opacity.description=How strong the accent-coloured glow behind the GalaConfig menu is.
+oneconfig.preferences.pause_game.description=Pause singleplayer worlds while the GalaConfig menu is open.
+oneconfig.preferences.ui_scale.description=Size of the GalaConfig menu in percent. 100 fits it to the window.
+oneconfig.preferences.restore_hud_editor.description=Reopens the HUD editor instead of the GalaConfig menu when the HUD editor was the last page you closed.
+oneconfig.preferences.instant_search.description=Focuses the search bar when the GalaConfig menu opens or you change pages.
+oneconfig.preferences.search_keybind.description=Focuses the search bar in the GalaConfig menu and HUD editor.
